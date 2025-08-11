@@ -1,0 +1,87 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: white;
+}
+
+.pig {
+  position: relative;
+}
+
+.face {
+  width: 300px;
+  height: 300px;
+  background-color: #ffb6c1;
+  border-radius: 50%;
+  position: relative;
+  border: 2px solid black;
+}
+
+.ear {
+  width: 100px;
+  height: 100px;
+  background-color: #ffb6c1;
+  border-radius: 50%;
+  position: absolute;
+  top: -50px;
+  border: 2px solid black;
+  z-index: -1;
+}
+
+.left-ear {
+  left: 20px;
+}
+
+.right-ear {
+  right: 20px;
+}
+
+.eye {
+  width: 60px;
+  height: 60px;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 80px;
+  border: 1px solid black;
+}
+
+.left-eye {
+  left: 60px;
+}
+
+.right-eye {
+  right: 60px;
+}
+
+.pupil {
+  width: 30px;
+  height: 30px;
+  background-color: black;
+  border-radius: 50%;
+  margin: 15px;
+}
+
+.snout {
+  width: 120px;
+  height: 60px;
+  background-color: hotpink;
+  border-radius: 50px;
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: 2px solid black;
+}
+
+.nostril {
+  width: 25px;
+  height: 35px;
+  background-color: black;
+  border-radius: 50%;
+}
